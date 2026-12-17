@@ -1,4 +1,3 @@
 # link
 
-[打开](pixkit://main.app)
-<a href="pixkit://main.app">打开</a>
+[打开 APP](https://kalynelinder40-maker.github.io/link/open.html)
